@@ -155,9 +155,22 @@ html, body {
     border-color: #000;
 }
 
+/* Modifier class for a 3rd alternate button color */
+.artifact-btn.btn-plain {
+    background-color: var(--artifact-btn-plain);
+    border-color: #000;
+    color: #f1f1f1;
+}
+
+.artifact-btn.btn-plain:hover {
+    background-color: var(--odw-red-hover);
+    border-color: #000;
+}
+
 @media (max-width: 440px) {
     .artifact-btn,
-    .artifact-btn.btn-alt2 {
+    .artifact-btn.btn-alt2,
+    .artifact-btn.btn-plain {
         padding: 4px 12px 4px 12px;
         font-size: 9px;
     }
