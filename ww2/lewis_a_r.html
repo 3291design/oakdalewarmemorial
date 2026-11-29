@@ -75,10 +75,10 @@
                     data-target="sidebar">
                     <span class="artifact-label">UK Home Front</span>
                 </a>
-                <!-- <a href="#" 
+                <a href="/ww2/ww2-timeline.html?jump=event-20sep1943"
                     class="artifact-btn btn-timeline">
                     <span class="artifact-label">View Timeline</span>
-                </a> -->
+                </a>
             </div>
             
              <!-- Bio Inline Thumbnail Trigger -->
@@ -121,9 +121,11 @@
     <div id="footer-placeholder"></div>
 </div> 
 <!-- END MAIN-CONTAINER -->
+    
     <!-- ========================================== -->
     <!-- MODALS AND TEMPLATES                       -->
     <!-- ========================================== -->
+    
     <!-- MINI-PROFILE MODAL -->
     <template id="hybrid-summary-payload">
         <div class="mini-profile-content">
@@ -134,8 +136,14 @@
                     <strong>Fate:</strong> Died on Active Service, 20 September 1943 (Age: 27 years old)
                 </div>
                 <hr class="basic">
-                <p class="display-text">Serving as an officer with 'Z' Battery, 21st Anti-Tank Regiment, Royal Artillery, 2nd Lt. Lewis engaged in home defense operations protecting vital British infrastructure[cite: 8]. He passed away on active service on 20 September 1943 at the age of 27 and lies buried in Penmaen Congregational Chapelyard near Oakdale[cite: 8]. <span class="pointer">&#9658;&nbsp;</span><a href="/ww2/lewis_a_r.html">Read Full Profile</a></p>
-                <a href="/stories/mh-ww2-home-front.html" class="artifact-btn btn-story hybrid-fetch-trigger" style="margin-top: 20px;" data-target="sidebar">
+                <p class="display-text">
+                    Serving as an officer with 'Z' Battery, 21st Anti-Tank Regiment, Royal Artillery, 2nd Lt. Lewis engaged in home defense operations protecting vital British infrastructure. He passed away on active service on 20 September 1943 at the age of 27 and lies buried in Penmaen Congregational Chapelyard near Oakdale.
+                </p>
+                <p class="display-text" style="margin-top: 10px;">
+                    <span class="pointer">&#9658;</span><a href="/ww2/lewis_a_r.html">Read Full Profile</a>
+                </p>
+                <a href="/stories/mh-ww2-home-front.html" 
+                    class="artifact-btn btn-story hybrid-fetch-trigger" style="margin-top: 20px;" data-target="sidebar">
                     <span class="artifact-label">UK Home Front</span>
                 </a>
             </div>
@@ -149,7 +157,6 @@
             <div class="award-verify">Award Verification</div>
             <h2 class="subhead_sm">Medals Awarded: Pte. Albert Richard Lewis</h2>
             <hr class="basic">
-            
             <div class="medal-display-row">
                 <div class="medal-item">
                     <img alt="1939-1945 Star Medal" src="/images/medal_1939-45-star_plain-lg.jpg">
@@ -167,15 +174,14 @@
         </div>
     </template>
     <!-- End Medal Modal -->
+
     <!-- THUMBNAIL MODAL -->
     <template id="modal-cemetery">
         <div class="modal-photo-showcase">
             <img src="/images/penmaen_chapel.jpg" alt="Penmaen Chapel and historic gravestones, Wales">
-            
             <div class="modal-caption">
                 Penmaen Congregational Chapelyard, Wales
             </div>
-            
             <div class="modal-showcase-link-wrap">
                 <a href="https://www.cwgc.org/visit-us/find-cemeteries-memorials/cemetery-details/42560/penmaen-congregational-chapelyard/" target="_blank" rel="noopener" class="plain-text">
                     <span class="pointer">&#9658;&nbsp;</span>Visit Official Cemetery Registry Website
