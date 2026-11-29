@@ -64,14 +64,14 @@
             <!-- Interactive Artifact Action Dock -->
             <div class="profile-artifact-dock">
                 <a href="/stories/mh-ww2-home-front.html" 
-                    class="artifact-btn btn-story hybrid-fetch-trigger" 
+                    class="artifact-btn btn-story btn-alt2 hybrid-fetch-trigger" 
                     data-target="sidebar">
                     <span class="artifact-label">UK Home Front</span>
                 </a>
-                <!-- <a href="#" 
+                <a href="/ww2/ww2-timeline.html?jump=event-19dec1940"
                     class="artifact-btn btn-timeline">
                     <span class="artifact-label">View Timeline</span>
-                </a> -->
+                </a>
             </div>
                 
             <!-- BIOGRAPHY TEXT -->
@@ -116,9 +116,11 @@
     <div id="footer-placeholder"></div>
 </div> 
 <!-- END MAIN-CONTAINER -->
+    
     <!-- ========================================== -->
     <!-- MODALS AND TEMPLATES                       -->
     <!-- ========================================== -->
+    
     <!-- MINI-PROFILE MODAL -->
     <template id="hybrid-summary-payload">
         <div class="mini-profile-content">
@@ -129,8 +131,14 @@
                     <strong>Fate:</strong> Killed on Active Service, 19 December 1940 (Age: 19 years old)
                 </div>
                 <hr class="basic">
-                <p class="display-text">Serving with No. 29 Squadron RAF during the height of the Blitz, Sgt. Watkins flew night-fighter interception patrols defending coastal and mainland British airspace against enemy raids. He lost his life on active service on 19 December 1940 at age 19 and rests in Jerusalem Chapelyard, Woodfieldside. <span class="pointer">&#9658;&nbsp;</span><a href="/ww2/watkins_i_w.html">Read Full Profile</a></p>
-                <a href="/stories/mh-ww2-home-front.html" class="artifact-btn btn-story hybrid-fetch-trigger" style="margin-top: 20px;" data-target="sidebar">
+                <p class="display-text">
+                    Serving with No. 29 Squadron RAF during the height of the Blitz, Sgt. Watkins flew night-fighter interception patrols defending coastal and mainland British airspace against enemy raids. He lost his life on active service on 19 December 1940 at age 19 and rests in Jerusalem Chapelyard, Woodfieldside. 
+                </p>
+                <p class="display-text" style="margin-top: 10px;">
+                    <span class="pointer">&#9658;</span><a href="/ww2/watkins_i_w.html">Read Full Profile</a>
+                </p>
+                <a href="/stories/mh-ww2-home-front.html" 
+                    class="artifact-btn btn-story btn-alt2 hybrid-fetch-trigger" style="margin-top: 20px;" data-target="sidebar">
                     <span class="artifact-label">UK Home Front</span>
                 </a>
             </div>
@@ -144,7 +152,6 @@
             <div class="award-verify">Award Verification</div>
             <h2 class="subhead_sm">Medals Awarded: Sgt. Iorwerth Walter Watkins</h2>
             <hr class="basic">
-            
             <div class="medal-display-row">
                 <div class="medal-item">
                     <img alt="1939-1945 Star Medal" src="/images/medal_1939-45-star_plain-lg.jpg">
@@ -163,15 +170,14 @@
         </div>
     </template>
     <!-- End Medal Modal -->
+
     <!-- THUMBNAIL MODAL -->
     <template id="modal-cemetery">
         <div class="modal-photo-showcase">
             <img src="/images/jerusalem_graveyard.jpg" alt="Jerusalem Chapelyard (Woodfieldside), Wales">
-            
             <div class="modal-caption">
                 Jerusalem Chapelyard (Woodfieldside), Wales
             </div>
-            
             <div class="modal-showcase-link-wrap">
                 <a href="https://www.cwgc.org/visit-us/find-cemeteries-memorials/cemetery-details/42562/woodfieldside-jerusalem-chapelyard/" target="_blank" rel="noopener" class="plain-text">
                     <span class="pointer">&#9658;&nbsp;</span>Visit Official Cemetery Registry Website
