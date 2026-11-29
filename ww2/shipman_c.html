@@ -62,13 +62,13 @@
                     <span class="artifact-label">Newspaper Article</span>
                 </a>
                 <a href="/stories/mh-ww2-home-front.html" 
-                    class="artifact-btn btn-story hybrid-fetch-trigger" 
-                    data-target="sidebar">
-                    <span class="artifact-label">UK Home Front</span></a>
-                <!-- <a href="#" 
-                    class="artifact-btn btn-timeline">
+                    class="artifact-btn btn-story btn-alt2 hybrid-fetch-trigger" data-target="sidebar">
+                    <span class="artifact-label">UK Home Front</span>
+                </a>
+                <a href="/ww2/ww2-timeline.html?jump=event-20sep1941"
+                class="artifact-btn btn-timeline">
                     <span class="artifact-label">View Timeline</span>
-                </a> -->
+                </a>
             </div>
             
             <!-- BIOGRAPHY TEXT -->
@@ -116,9 +116,11 @@
     <div id="footer-placeholder"></div>
 </div> 
 <!-- END MAIN-CONTAINER -->
+    
     <!-- ========================================== -->
     <!-- MODALS AND TEMPLATES                       -->
     <!-- ========================================== -->
+    
     <!-- MINI-PROFILE MODAL -->
     <template id="hybrid-summary-payload">
         <div class="mini-profile-content">
@@ -129,7 +131,12 @@
                     <strong>Fate:</strong> Died on Active Service, 20 September 1941 (Age: 41 years old)
                 </div>
                 <hr class="basic">
-                <p class="display-text">A veteran Petty Officer Stoker serving with the Royal Navy, PO Shipman provided essential technical engineering service at UK naval home establishments during the war's opening years. He passed away on active service on 20 September 1941 at age 41 and lies buried in Jerusalem Chapelyard, Woodfieldside. <span class="pointer">&#9658;&nbsp;</span><a href="/ww2/shipman_c.html">Read Full Profile</a></p>
+                <p class="display-text">
+                    A veteran Petty Officer Stoker serving with the Royal Navy, PO Shipman provided essential technical engineering service at UK naval home establishments during the war's opening years. He passed away on active service on 20 September 1941 at age 41 and lies buried in Jerusalem Chapelyard, Woodfieldside.
+                </p>
+                <p class="display-text" style="margin-top: 10px;">
+                    <span class="pointer">&#9658;</span><a href="/ww2/shipman_c.html">Read Full Profile</a>
+                </p>
                 <a href="/stories/mh-ww2-home-front.html" class="artifact-btn btn-story hybrid-fetch-trigger" style="margin-top: 20px;" data-target="sidebar">
                     <span class="artifact-label">UK Home Front</span>
                 </a>
@@ -137,13 +144,13 @@
         </div>
     </template>
     <!-- END PROFILE MODAL -->
+
     <!-- MEDAL MODAL -->
     <template id="modal-medals">
         <div class="mini-profile-content modal-medals-1">
             <div class="award-verify">Award Verification</div>
             <h2 class="subhead_sm">Medals Awarded: P.O. Stoker Charles Shipman</h2>
             <hr class="basic">
-            
             <div class="medal-display-row">
                 <div class="medal-item">
                     <img alt="1939-1945 War Medal" src="/images/medal_1939-45-war_lg.jpg">
@@ -153,15 +160,14 @@
         </div>
     </template> 
     <!-- End Medal Modal -->
+
     <!-- THUMBNAIL MODAL -->
     <template id="modal-cemetery">
         <div class="modal-photo-showcase">
             <img src="/images/jerusalem_graveyard.jpg" alt="Jerusalem Chapelyard (Woodfieldside), Wales">
-            
             <div class="modal-caption">
                 Jerusalem Chapelyard (Woodfieldside), Wales
             </div>
-            
             <div class="modal-showcase-link-wrap">
                 <a href="https://www.cwgc.org/visit-us/find-cemeteries-memorials/cemetery-details/42562/woodfieldside-jerusalem-chapelyard/" target="_blank" rel="noopener" class="plain-text">
                     <span class="pointer">&#9658;&nbsp;</span>Visit Official Cemetery Registry Website
