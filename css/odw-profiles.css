@@ -416,7 +416,7 @@
     column-count: 2;
     column-gap: 80px;
     max-width: max-content;
-    margin: 0 auto;
+    margin: 0px auto 0px 100px;
 }
 .soldier-roster-grid a {
     display: block;
