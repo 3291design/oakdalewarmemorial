@@ -12,6 +12,7 @@
     SECTION 3: SYSTEM NAVIGATION & TOOLTIPS 
     SECTION 4: GRAPHICS & HOVER EFFECTS
     SECTION 5: STORY FOOTNOTE GRIDS & THUMBNAILS
+    SECTION 6: STORIES TABBED PAGE CORE & CANVAS
 ========================================================================== */
 
 /* Global Overflow Guard */
@@ -598,11 +599,11 @@ a:has(img[src*="fallen_"]):hover img {
 }
 
 /* ==========================================================================
-  6. WWII TABBED PAGE CORE & CANVAS
+  6. STORIES TABBED PAGE CORE & CANVAS
 ========================================================================== */
 
 /* 6.1. Turn the main tier into an invisible chassis */
-.page-core.ww2-tabbed-core {
+.page-core.stories-tabbed-core {
     background-color: transparent !important;
     background: none !important;
     box-shadow: none !important;
@@ -611,7 +612,7 @@ a:has(img[src*="fallen_"]):hover img {
 }
 
 /* 6.2. Re-apply the solid background to the new inner canvas */
-.ww2-story-canvas {
+.story-canvas {
     background-color: #ffffff; 
     
     /* Restores the lost mobile side margins */
