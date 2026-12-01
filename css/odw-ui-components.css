@@ -2,8 +2,8 @@
    OAKDALE WAR MEMORIAL - UI COMPONENTS (odw-ui-components.css)
    Purpose: Global artifact buttons, Wikipedia-style reference tooltips,
             bottom-anchored Back-to-Top dock button, and page navigation states.
-   File Version: v2.0 (Refactored to inherit from odw-core.css Master Variables)
-   Notes: Expanding artifact-btn(s) and consolidating css.
+   File Version: v2.1 (Refactored to inherit from odw-core.css Master Variables)
+   Notes: Expanding artifact-btn(s) and consolidating css & new tabs
    ========================================================================== */
 
    /* ==========================================================================
