@@ -662,7 +662,7 @@ a:has(img[src*="fallen_"]):hover img {
 
 .story-top-tab:hover {
     background-color: var(--odw-red-hover);
-    color: #eaeaea;
+    color: #fff;
     text-decoration: underline dashed 1px;
     text-underline-offset: 4px;
     box-shadow: inset 0px -2px 4px rgba(0, 0, 0, 0.04); 
